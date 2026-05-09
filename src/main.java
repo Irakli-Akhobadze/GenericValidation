@@ -15,7 +15,7 @@ public class main {
             }
 
             public String getErrorMessage() {
-                return "Name is empty";
+                return "სახელის ველი ცარიელია!";
             }
         });
 
@@ -25,7 +25,7 @@ public class main {
             }
 
             public String getErrorMessage() {
-                return "Age must be at least 18";
+                return "18 წლის მაინც უნდა იყო!";
             }
         });
 
